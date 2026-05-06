@@ -63,11 +63,12 @@ Para construir el proyecto para producción (archivos estáticos finales que con
 
 ---
 
-## 🗃️ Control de Versiones
+## 🗃️ Control de Versiones e Integración Continua
 
 Este proyecto sigue una estructura de desarrollo por *Sprints*. Se recomienda encapsular las características funcionales utilizando *commits* descriptivos al finalizar cada fase importante del tablero de tareas para asegurar puntos de restauración estables.
 
-**Último hito versionado:** Finalización de físicas vectoriales y sistema de auto-recuperación en bordes (Sprint 2).
+*   **Repositorio Remoto:** El código fuente se mantiene sincronizado con GitHub como rama principal (`main`).
+*   **Último hito versionado:** Sincronización inicial en repositorio remoto (Físicas vectoriales y auto-recuperación finalizadas).
 
 ---
 
