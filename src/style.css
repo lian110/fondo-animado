@@ -1,0 +1,18 @@
+/* Reseteo básico para fondos de pantalla */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow: hidden; /* Oculta cualquier barra de desplazamiento */
+  background-color: #000000; /* Fondo negro por defecto */
+  width: 100vw;
+  height: 100vh;
+}
+
+/* El canvas que generará Three.js se comportará como un bloque */
+canvas {
+  display: block;
+}
