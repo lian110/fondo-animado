@@ -88,10 +88,14 @@ Este proyecto sigue una estructura de desarrollo por *Sprints*. Se recomienda en
 - [x] Implementación de eventos de estado (`mouseleave` y `blur`) para gestionar pérdida de foco.
 - [x] Arquitectura robusta: Adición de sistema de auto-recuperación (Idle Return / Edge Escape Catcher) evaluando la longitud de vectores (`velocity == 0`), eliminando rastros de diagnóstico para optimización en producción.
 
-### Sprint 3: Geometría de Estela Continua (En progreso)
-- [ ] Definir la estructura de datos (BufferGeometry o InstancedMesh) para el rastro sólido.
-- [ ] Conectar los vértices de la estela a las coordenadas históricas de la cabeza del cometa.
-- [ ] Programar el efecto ondulante y el desvanecimiento (Fade-out) en la cola del trazo.
+### Sprint 3: Geometría de Estela Continua y Control (En progreso)
+- [x] Arquitectura de Control: Integración avanzada de `lil-gui` aislando variables.
+- [x] Correcciones Varias: Ajustes de profundidad Z, manipuladores DOM, y sincronización en tiempo real de callbacks.
+- [x] Generación Procedural de Geometría: Creación del núcleo central encapsulado en un `THREE.Group` conteniendo un círculo base sólido (Luz), un `ShapeGeometry` superpuesto como parche de sombra (Luna Menguante perfecta), y un trazado de vértices manual para la base de la estela triangular.
+- [x] Derivación Matemática de Color: Automatización del `Drop Shadow` generando clones oscurecidos (`multiplyScalar`). Independización de variables de color (`colorEstela`).
+- [x] Corrección de Eventos UI (`Bugfix`): Sincronización completa de todos los inputs del panel de control con la función de reconstrucción geométrica `actualizarCometa()`.
+- [ ] Conectar los vértices de la bandera a un "Buffer Histórico" para simular el desplazamiento inercial.
+- [ ] Programar el efecto ondulante de la bandera mediante funciones trigonométricas (Seno/Coseno).
 
 ---
 
